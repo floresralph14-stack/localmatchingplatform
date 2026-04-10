@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SkillNex</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="dashboard-container">
+        <aside class="dashboard-sidebar">
+            <div class="sidebar-header">
+                <h1>Dashboard</h1>
+                <p>Welcome to SkillNex!</p>
+            </div>
+            <nav class="sidebar-nav">
+                <button class="sidebar-btn primary">Browse Jobs</button>
+                <button class="sidebar-btn secondary">My Proposals</button>
+                <button class="sidebar-btn primary">Post a Job</button>
+
+                <button class="sidebar-btn primary">Messages</button>
+                <button class="sidebar-btn secondary">Analytics</button>
+            </nav>
+        </aside>
+<main class="dashboard-main">
+            <header class="dashboard-header">
+                <button id="profileBtn" class="profile-header-btn">👤</button>
+            </header>
+            <div id="dashboardView" class="main-content dashboard-default">
+                <h2>Your Dashboard Content</h2>
+                <p>Select a section from the sidebar to get started.</p>
+            </div>
+            <div id="profileView" class="main-content profile-view hidden">
+                <div class="profile-info">
+                    <h2>Profile Settings</h2>
+                    <div class="profile-account">
+                        <label>Account Email:</label>
+                        <p id="userEmailDisplay">No account info</p>
+                    </div>
+                    <div class="profile-field">
+                        <label for="nickname">Nickname:</label>
+                        <input type="text" id="nickname" placeholder="Enter nickname">
+                    </div>
+                    <div class="profile-field">
+                        <label for="description">Description:</label>
+                        <textarea id="description" placeholder="Tell us about yourself..." rows="4"></textarea>
+                    </div>
+                    <div class="profile-actions">
+                        <button id="saveProfile">Save Changes</button>
+                    </div>
+                </div>
+                <button id="logoutBtn" class="logout-btn">Log Out</button>
+            </div>
+        </main>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>

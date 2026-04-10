@@ -1,0 +1,1 @@
+# Remove Sidebar Profile Button & Icon-Only Header Toggle\n\n## Approved Plan Steps:\n- [x] Step 1: Edit dashboard.html to remove sidebar Profile button\n- [x] Step 2: Edit script.js to remove sidebarProfile references, update toggleProfile for icons only (👤 ↔ 🏠)\n- [ ] Step 3: Test dashboard navigation (no sidebar Profile, header toggles icons only)\n- [ ] Step 4: Complete task
